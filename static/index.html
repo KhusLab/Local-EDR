@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Local EDR Lab</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Local EDR Lab</h1>
+        <p>Endpoint activity and detections from this machine</p>
+      </div>
+      <div class="status">
+        <span class="dot"></span>
+        <span id="updated">Waiting for data</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel alerts">
+        <div class="panel-title">
+          <h2>Alerts</h2>
+          <span id="alert-count">0</span>
+        </div>
+        <div id="alerts" class="list empty">No alerts yet</div>
+      </section>
+
+      <section class="panel events">
+        <div class="panel-title">
+          <h2>Recent Process Events</h2>
+          <span id="event-count">0</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Host</th>
+                <th>Process</th>
+                <th>Command Line</th>
+              </tr>
+            </thead>
+            <tbody id="events"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
+
